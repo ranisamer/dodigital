@@ -12,6 +12,7 @@
 - Header and footer are duplicated in every `.html` page — when editing them, update every page.
 - Buy buttons: card payments use Stripe Payment Links (account "dodigital.me"). Each product page has the pay button written statically in its `.actions` div (`<a class="btn btn--grad" href="https://buy.stripe.com/...">ادفع بالبطاقة وحمّل فورًا</a>` + "لديك سؤال؟" contact button + `.pay-note`); there is NO "order via WhatsApp" button on product pages any more (owner's request). The `STRIPE` map in `assets/js/main.js` lists the same links for reference. After payment Stripe redirects the buyer to that product's Google Drive file (set on the Stripe link, never in this repo). There is no cart or payment backend. New product = create its Stripe product/price/payment link (SAR), put the link in the page's `.actions`, and add it to `STRIPE`.
 - When adding a page: copy an existing inner page (e.g. `blog.html`), add it to `sitemap.xml`, and link it from the header menu if needed.
+- `google54f84252553d8dcd.html` (root) is the Google Search Console verification file — never delete or rename it.
 - Never commit secrets or WordPress backups (`*.sql`, `*.sql.gz`, `wp-config.php`). The repo is public.
 - Analytics: Microsoft Clarity (project `zlq8cw2qb1`) is in every page's `<head>` next to AdSense; new pages must include both snippets (copy them from an existing page). The privacy policy mentions both.
 - Icons: Font Awesome 6 is self-hosted in `assets/vendor/fontawesome`.

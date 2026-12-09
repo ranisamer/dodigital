@@ -308,7 +308,7 @@ ul { list-style: none; }
 .prose ul, .prose ol { margin: 0 0 22px; padding-inline-start: 4px; }
 .prose ul li, .prose ol li { position: relative; padding-inline-start: 28px; margin-bottom: 10px; }
 .prose ul li::before { content: ""; position: absolute; inset-inline-start: 4px; top: 13px; width: 8px; height: 8px; border-radius: 50%; background: var(--primary); }
-.prose ol { counter-reset: n; }
+.prose ol { counter-reset: n; list-style: none; }
 .prose ol li { counter-increment: n; }
 .prose ol li::before { content: counter(n); position: absolute; inset-inline-start: 0; top: 4px; width: 22px; height: 22px; border-radius: 7px; background: var(--primary-50); color: var(--primary-600); font-size: 13px; font-weight: 800; display: grid; place-items: center; }
 .prose a { color: var(--primary-600); font-weight: 700; border-bottom: 1.5px solid rgba(20,174,207,.35); }

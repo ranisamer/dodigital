@@ -549,3 +549,18 @@ html[dir="ltr"] body { direction: ltr; }
 .svc-ask:hover { color: #1DA851; }
 .svc-ask i { color: #1DA851; }
 .svc-card .svc-ask { align-self: center; }
+
+/* ===== Proof: results + reviews (services page) ===== */
+.proof-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 34px; }
+.proof-stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; text-align: center; }
+.proof-stat strong { display: block; font-size: 38px; line-height: 1.2; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.proof-stat span { display: block; color: var(--text); font-size: 15.5px; margin-top: 6px; }
+.proof-stat em { display: block; font-style: normal; color: var(--muted); font-size: 13px; margin-top: 6px; }
+.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.review { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; gap: 14px; }
+.review blockquote { margin: 0; color: var(--text); font-size: 15.5px; line-height: 1.9; }
+.review blockquote::before { content: "\201D"; display: block; font-size: 44px; line-height: .6; color: var(--primary); margin-bottom: 8px; }
+.review figcaption { margin-top: auto; font-weight: 700; color: var(--ink); font-size: 15px; }
+.proof-source { text-align: center; color: var(--muted); font-size: 14px; margin-top: 22px; }
+.proof-source a { color: var(--primary-600); text-decoration: underline; }
+@media (max-width: 900px) { .proof-stats, .reviews { grid-template-columns: 1fr; } }

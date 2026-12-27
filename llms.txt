@@ -11,6 +11,7 @@
 - [قوالب للتسويق](https://dodigital.me/templates.html): مخططات PDF عربية للسوشيال ميديا والإعلانات والمواسم
 - [كتبنا](https://dodigital.me/books.html): كتاب ChatGPT بالعربي
 - [تواصل معنا](https://dodigital.me/contact.html): واتساب والبريد والمكاتب
+- [دليل المتجر الإلكتروني في الخليج](https://dodigital.me/store-guide.html): كل مقالات المتاجر مرتبة حسب مراحل نمو المتجر
 - [English blog](https://dodigital.me/en/blog.html): practical marketing and e-commerce guides for the Gulf
 
 ## المقالات العربية

@@ -66,6 +66,9 @@
 .gd-video video{width:100%;height:auto;aspect-ratio:9/16;border-radius:22px;background:#000;box-shadow:0 20px 50px rgba(11,16,38,.18)}
 .gd-video h2{margin:10px 0}.gd-video p{color:var(--muted);margin:0 0 18px}
 @media(max-width:760px){.gd-video{grid-template-columns:1fr;gap:20px;text-align:center}.gd-video video{max-width:300px;margin:0 auto;display:block}.gd-video p{text-align-last:center}}
+.gd-hero-timer{margin:14px 0 0;color:#fff;font-size:15px}.gd-hero-timer i{color:var(--accent);margin-inline-end:6px}.gd-hero-timer b{color:var(--accent);font-variant-numeric:tabular-nums;unicode-bidi:isolate}.gd-hero-timer del{color:rgba(255,255,255,.65)}
+.gd-price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 14px}.gd-price strong{font-size:32px;color:var(--ink)}.gd-price del{font-size:20px;color:var(--muted)}.gd-price span{font-size:13px;font-weight:700;color:#fff;background:#e5484d;border-radius:999px;padding:3px 10px}
+.gd-sticky del{font-size:13px;color:var(--muted);font-weight:400}.gd-sticky b{font-variant-numeric:tabular-nums;unicode-bidi:isolate;color:#e5484d}
 .gd-sticky{display:none}
 @media(max-width:760px){.gd-fit,.gd-tools{grid-template-columns:1fr}
 .gd-sticky{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(11,16,38,.08);padding:10px 16px;align-items:center;justify-content:space-between;gap:12px}
@@ -107,11 +110,12 @@ body{padding-bottom:70px}.wa-float{bottom:84px}}
       <h1>ابنِ فريق تسويق كاملًا بالذكاء الاصطناعي</h1>
       <p>دليل عملي خطوة بخطوة: أربعة وكلاء على كلود، تبنيهم في أربعة أسابيع، ويبقى قرار النشر والصرف والإرسال بيدك.</p>
       <div class="gd-hero-cta"><a class="btn btn--grad" href="https://buy.stripe.com/00wbJ31pY0V0h0T6Ym5gc0C" rel="noopener"><i class="fas fa-credit-card"></i> اشترِ الدليل: 97 ريال</a><span><i class="fas fa-file-pdf"></i> PDF · 20 صفحة · ضمان استرجاع 7 أيام</span></div>
+      <p class="gd-hero-timer js-launch"><i class="far fa-clock"></i> عرض الإطلاق ينتهي خلال <b data-cd>7 يوم 00:00:00</b> · بعده يصبح السعر <del>199 ريال</del></p>
     </div>
   </section>
   <section class="section">
     <div class="container pd">
-      <div class="pd__media"><div class="pd__mockup pd__mockup--3d"><div class="price-tag"><strong>97 ريال</strong></div><div class="book3d" data-book3d tabindex="0" role="img" aria-label="دليل فريق التسويق بالذكاء الاصطناعي: اسحب لتدوير الكتاب أو اضغط لقلبه" style="--spine:#1C2A4A"><div class="book3d__inner"><div class="book3d__face book3d__front"><img src="assets/img/products/ai-marketing-team-front.jpg" alt="غلاف دليل ابنِ فريق تسويق كاملًا بالذكاء الاصطناعي" width="600" height="848"></div><div class="book3d__face book3d__back"><img src="assets/img/products/ai-marketing-team-back.jpg" alt="صفحة المحتويات من الدليل" width="600" height="848" loading="lazy"></div><div class="book3d__spine"></div><div class="book3d__side"></div><div class="book3d__top"></div><div class="book3d__bottom"></div></div></div><p class="book3d-hint"><i class="fas fa-hand-pointer"></i> اسحب الكتاب لتدويره، أو اضغط عليه لقلبه</p></div></div>
+      <div class="pd__media"><div class="pd__mockup pd__mockup--3d"><div class="price-tag"><del class="js-launch">199 ريال</del><strong>97 ريال</strong></div><div class="book3d" data-book3d tabindex="0" role="img" aria-label="دليل فريق التسويق بالذكاء الاصطناعي: اسحب لتدوير الكتاب أو اضغط لقلبه" style="--spine:#1C2A4A"><div class="book3d__inner"><div class="book3d__face book3d__front"><img src="assets/img/products/ai-marketing-team-front.jpg" alt="غلاف دليل ابنِ فريق تسويق كاملًا بالذكاء الاصطناعي" width="600" height="848"></div><div class="book3d__face book3d__back"><img src="assets/img/products/ai-marketing-team-back.jpg" alt="صفحة المحتويات من الدليل" width="600" height="848" loading="lazy"></div><div class="book3d__spine"></div><div class="book3d__side"></div><div class="book3d__top"></div><div class="book3d__bottom"></div></div></div><p class="book3d-hint"><i class="fas fa-hand-pointer"></i> اسحب الكتاب لتدويره، أو اضغط عليه لقلبه</p></div></div>
       <div>
         <span class="badge badge--green" style="margin-bottom:14px"><i class="fas fa-file-pdf"></i> PDF · 20 صفحة · عربي · 97 ريال</span>
         <h2 style="font-size:32px;margin-bottom:12px">ماذا ستتعلم في الدليل؟</h2>
@@ -123,6 +127,7 @@ body{padding-bottom:70px}.wa-float{bottom:84px}}
           <li><i class="fas fa-check"></i> ذاكرة واحدة للفريق، وجدول صلاحيات، وتشغيل أسبوعي، ومؤشرات نجاح</li>
           <li><i class="fas fa-check"></i> خطة إطلاق في أربعة أسابيع مع علامات جاهزية لكل وكيل</li>
         </ul>
+        <div class="gd-price"><strong>97 ريال</strong><del class="js-launch">199 ريال</del><span class="js-launch">عرض الإطلاق حتى 5 يناير</span></div>
         <div class="actions has-pay">
           <a class="btn btn--grad" href="https://buy.stripe.com/00wbJ31pY0V0h0T6Ym5gc0C" rel="noopener"><i class="fas fa-credit-card"></i> ادفع بالبطاقة: 97 ريال</a>
           <a class="btn btn--line" href="contact.html">لديك سؤال؟</a>
@@ -209,7 +214,7 @@ body{padding-bottom:70px}.wa-float{bottom:84px}}
       <p class="gd-final__note"><i class="fas fa-circle-check"></i> ضمان استرجاع 7 أيام · <i class="fas fa-lock"></i> دفع آمن عبر Stripe · Visa · Mastercard · Apple Pay · Google Pay</p>
     </div></div>
   </section>
-  <div class="gd-sticky"><div><strong>97 ريال</strong><span>ضمان استرجاع 7 أيام</span></div><a class="btn btn--grad btn--sm" href="https://buy.stripe.com/00wbJ31pY0V0h0T6Ym5gc0C" rel="noopener">اشترِ الآن</a></div>
+  <div class="gd-sticky"><div><strong>97 ريال <del class="js-launch">199</del></strong><span class="js-launch">ينتهي العرض خلال <b data-cd></b></span></div><a class="btn btn--grad btn--sm" href="https://buy.stripe.com/00wbJ31pY0V0h0T6Ym5gc0C" rel="noopener">اشترِ الآن</a></div>
 </main>
 
 <!-- ===== FOOTER (same on every page) ===== -->
@@ -259,9 +264,10 @@ body{padding-bottom:70px}.wa-float{bottom:84px}}
 <script src="assets/js/main.js?v=20261229b"></script>
 <script>
 (function(){var o=document.querySelector('.gd-offer');if(!o)return;var end=new Date(o.dataset.offerEnd).getTime(),after=o.dataset.payAfter;
-function expire(){o.remove();document.querySelectorAll('a[href*="00wbJ31pY0V0h0T6Ym5gc0C"]').forEach(function(a){a.href=after});
+function expire(){o.remove();document.querySelectorAll('.js-launch').forEach(function(e){e.remove()});document.querySelectorAll('a[href*="00wbJ31pY0V0h0T6Ym5gc0C"]').forEach(function(a){a.href=after});
 var w=document.createTreeWalker(document.querySelector('main')||document.body,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){if(n.nodeValue.indexOf('97 ريال')>-1)n.nodeValue=n.nodeValue.split('97 ريال').join('199 ريال')}}
 function tick(){var r=end-Date.now();if(r<=0){clearInterval(iv);expire();return}var s=Math.floor(r/1000),v={d:Math.floor(s/86400),h:Math.floor(s%86400/3600),m:Math.floor(s%3600/60),s:s%60};
+var p=function(x){return String(x).padStart(2,'0')},str=v.d+' يوم '+p(v.h)+':'+p(v.m)+':'+p(v.s);document.querySelectorAll('[data-cd]').forEach(function(e){e.textContent=str});
 for(var k in v){var e=o.querySelector('[data-u="'+k+'"]');if(e)e.textContent=k==='d'?v[k]:String(v[k]).padStart(2,'0')}}
 var iv=setInterval(tick,1000);tick();})();
 </script>

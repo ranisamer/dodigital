@@ -180,6 +180,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // While a link is empty, that page keeps the WhatsApp button only.
   const STRIPE = {
     "ai-marketing-team-guide.html": "https://buy.stripe.com/00wbJ31pY0V0h0T6Ym5gc0C",
+    "en/ai-marketing-team-guide.html": "https://buy.stripe.com/fZudRbecKfPU5ib5Ui5gc0D",
     "product-chatgpt.html": "https://buy.stripe.com/fZueVf8SqeLQ25Z82q5gc0f",
     "template-ads-planner.html": "https://buy.stripe.com/4gMbJ3b0yavA5ibdmK5gc0b",
     "template-all-bundle.html": "https://buy.stripe.com/7sYdRb6KigTYaCvaay5gc0e",

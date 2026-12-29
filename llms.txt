@@ -62,6 +62,7 @@
 
 ## English articles
 
+- [Build a Full Marketing Team with AI (English PDF guide)](https://dodigital.me/en/ai-marketing-team-guide.html): A 20-page English PDF guide (97 SAR) by Mohammed Hisham Abu Al-Komboz, published by DoDigital, for building four marketing agents on Claude: social media, SEO, ads and sales, with you approving publishing, spending and sending.
 - [Retargeting Ads for Gulf Online Stores](https://dodigital.me/en/retargeting-ads-gulf-online-store.html): A practical guide to retargeting for small online stores in Saudi Arabia, the UAE and the Gulf: installing and testing pixels on Salla, Zid and Shopify, audience windows by purchase intent, platforms, messages per audience, frequency and budget, WhatsApp and email reminders and measuring incremental sales.
 - [How to Choose a Niche for Your First Gulf Online Store](https://dodigital.me/en/choose-niche-first-online-store-gulf.html): A practical guide for first-time founders in Saudi Arabia, the UAE and the Gulf: shortlist product ideas, check demand with free tools, calculate profit per order with 5% or 15% VAT, score practical risks, compare ideas on a scorecard and test before buying stock.
 - [How to Hire a Marketing Freelancer or Agency in the Gulf](https://dodigital.me/en/hire-freelancer-marketing-agency-gulf.html): A practical guide for Gulf small businesses hiring a marketing freelancer or agency: what to outsource, a one-page brief template, testing candidates, comparing quotes, contract clauses, giving account access without passwords, the first 30 days and a clean handover.

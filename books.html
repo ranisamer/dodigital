@@ -85,7 +85,7 @@
             <span class="badge badge--green" style="align-self:flex-start;margin-bottom:12px"><i class="fas fa-file-pdf"></i> دليل PDF · 20 صفحة</span>
             <h3>ابنِ فريق تسويق كاملًا بالذكاء الاصطناعي</h3>
             <p>أربعة وكلاء على كلود للسوشيال والسيو والإعلانات والمبيعات، تبنيهم في أربعة أسابيع والقرار يبقى بيدك.</p>
-            <div class="product-card__foot"><span class="price">97 ر.س</span><span class="link-arrow">التفاصيل <i class="fas fa-arrow-left"></i></span></div>
+            <div class="product-card__foot"><span class="price js-guide-price"><del>199</del>97 ر.س</span><span class="link-arrow">التفاصيل <i class="fas fa-arrow-left"></i></span></div>
           </div>
         </a>
       </div>
@@ -102,6 +102,9 @@
   </section>
 
 </main>
+<script>
+if (Date.now() >= Date.parse("2027-01-05T23:59:59+03:00")) document.querySelectorAll(".js-guide-price").forEach(function (e) { e.textContent = "199 ر.س"; });
+</script>
 
 <!-- ===== FOOTER (same on every page) ===== -->
 <footer class="footer">

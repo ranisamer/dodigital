@@ -11,9 +11,9 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="DoDigital">
-<meta property="og:title" content="تواصل معنا | DoDigital">
-<meta property="og:description" content="تواصل مع فريق DoDigital عبر واتساب أو البريد للاستفسار عن الكتب وقوالب التسويق والبرومبتات أو للمساعدة بعد الشراء.">
-<meta property="og:url" content="https://dodigital.me/services-thanks.html">
+<meta property="og:title" content="شكرًا لشرائك الدليل | DoDigital">
+<meta property="og:description" content="تم استلام دفعتك لدليل فريق التسويق بالذكاء الاصطناعي.">
+<meta property="og:url" content="https://dodigital.me/guide-thanks.html">
 <meta property="og:image" content="https://dodigital.me/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=2">
@@ -62,8 +62,8 @@
 
   <section class="page-hero">
     <div class="container">
-      <h1>شكرًا لشرائك! تم استلام دفعتك ✅</h1>
-      <p>خطوة أخيرة: اكتب بريدك الإلكتروني، ونرسل لك الدليل بالنسختين العربية والإنجليزية.</p>
+      <h1 data-t="h">شكرًا لشرائك! تم استلام دفعتك ✅</h1>
+      <p data-t="lead">خطوة أخيرة: اكتب بريدك الإلكتروني، ونرسل لك الدليل بالنسختين العربية والإنجليزية.</p>
     </div>
   </section>
 <main>
@@ -71,19 +71,25 @@
     <div class="container" style="max-width:620px">
       <div class="gt-box">
         <form data-guide-form novalidate>
-          <label for="gt-name">الاسم</label>
+          <label for="gt-name" data-t="name">الاسم</label>
           <input id="gt-name" name="name" type="text" autocomplete="name" required placeholder="اسمك">
-          <label for="gt-email">البريد الإلكتروني</label>
+          <label for="gt-email" data-t="email">البريد الإلكتروني</label>
           <input id="gt-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" dir="ltr">
-          <p class="gt-err" data-err hidden>اكتب اسمك وبريدًا إلكترونيًا صحيحًا.</p>
-          <button class="btn btn--grad" type="submit"><i class="fas fa-envelope"></i> أرسل لي الدليل</button>
-          <p class="gt-note">اكتب نفس البريد الذي استخدمته في الدفع إن أمكن. <span dir="ltr" lang="en">Enter your email and we'll send you both editions.</span></p>
+          <p class="gt-err" data-err role="alert" hidden>اكتب اسمك وبريدًا إلكترونيًا صحيحًا.</p>
+          <button class="btn btn--grad" type="submit"><i class="fas fa-envelope"></i> <span data-t="btn">أرسل لي الدليل</span></button>
+          <p class="gt-note" data-t="note">اكتب نفس البريد الذي استخدمته في الدفع إن أمكن. <span dir="ltr" lang="en">Enter your email and we'll send you both editions.</span></p>
         </form>
-        <div data-guide-done hidden class="gt-done">
+        <div data-guide-done hidden class="gt-done" tabindex="-1">
           <i class="fas fa-circle-check"></i>
-          <h2>افتح بريدك الآن</h2>
-          <p>أرسلنا لك رسالة من DoDigital. اضغط زر <b>التأكيد</b> داخلها، وستصلك رسالة الشكر ورابطا الدليل بالنسختين العربية والإنجليزية.</p>
-          <p class="gt-note">لم تجد الرسالة خلال دقائق؟ تفقّد مجلد الرسائل غير المرغوبة أو العروض، أو راسلنا على <a href="https://wa.me/971552473989" rel="noopener">واتساب</a> أو على info@dodigital.me.</p>
+          <h2 data-t="dh">افتح بريدك الآن</h2>
+          <p data-t="dp">أرسلنا لك رسالة من DoDigital. اضغط زر <b>التأكيد</b> داخلها، وستصلك رسالة الشكر ورابطا الدليل بالنسختين العربية والإنجليزية.</p>
+          <p class="gt-note" data-t="dn">لم تجد الرسالة خلال دقائق؟ تفقّد مجلد الرسائل غير المرغوبة أو العروض، أو راسلنا على <a href="https://wa.me/971552473989" rel="noopener">واتساب</a> أو على info@dodigital.me.</p>
+        </div>
+        <div data-guide-wa hidden class="gt-done" tabindex="-1">
+          <i class="fab fa-whatsapp"></i>
+          <h2 data-t="wh">أرسل الرسالة على واتساب</h2>
+          <p data-t="wp">فتحنا لك واتساب برسالة جاهزة فيها اسمك وبريدك. اضغط إرسال، ونرسل لك الدليل بالنسختين.</p>
+          <a class="btn btn--grad" data-wa-link href="https://wa.me/971552473989" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> <span data-t="wb">افتح واتساب</span></a>
         </div>
       </div>
     </div>
@@ -104,15 +110,23 @@ var q=new URLSearchParams(location.search),ed=q.get('ed')==='en'?'en':'ar',price
 var key='dd_purchase_'+(sid||'x');
 if(!sessionStorage.getItem(key)){sessionStorage.setItem(key,'1');(function send(){if(typeof window.clarity!=='function')return setTimeout(send,300);
 window.clarity('set','product','ai-marketing-team-guide-'+ed);window.clarity('set','price_sar',price);if(sid)window.clarity('set','checkout_session',sid);window.clarity('event','purchase');window.clarity('upgrade','purchase');})();}
-var f=document.querySelector('[data-guide-form]'),done=document.querySelector('[data-guide-done]');
+var EN={h:"Thank you! Your payment was received ✅",lead:"One last step: enter your email and we'll send you the guide in English and Arabic.",name:"Name",email:"Email",btn:"Send me the guide",note:"Use the same email you paid with if you can.",dh:"Check your inbox",dp:"We sent you an email from DoDigital. Press the confirm button inside it, and your thank-you email with both download links will follow.",dn:"Can't find it after a few minutes? Check your spam or promotions folder, or email info@dodigital.me.",wh:"Send the WhatsApp message",wp:"We opened WhatsApp with a message containing your name and email. Press send, and we'll send you both editions.",wb:"Open WhatsApp"};
+var MSG=ed==='en'?{bad:'Enter your name and a valid email address.',net:"That didn't go through. Check your connection and try again, or email info@dodigital.me."}:{bad:'اكتب اسمك وبريدًا إلكترونيًا صحيحًا.',net:'تعذّر الإرسال. تحقق من اتصالك وحاول مرة أخرى، أو راسلنا على info@dodigital.me.'};
+if(ed==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr';document.title='Thank you for your purchase | DoDigital';
+document.querySelectorAll('[data-t]').forEach(function(e){if(EN[e.dataset.t])e.textContent=EN[e.dataset.t]});document.getElementById('gt-name').placeholder='Your name'}
+var f=document.querySelector('[data-guide-form]'),done=document.querySelector('[data-guide-done]'),wa=document.querySelector('[data-guide-wa]'),err=f.querySelector('[data-err]'),btn=f.querySelector('button');
+function show(box){f.hidden=true;box.hidden=false;box.focus()}
+function fail(t){err.textContent=t;err.hidden=false;btn.disabled=false}
 f.addEventListener('submit',function(e){e.preventDefault();
-var n=f.name.value.trim(),em=f.email.value.trim(),err=f.querySelector('[data-err]');
-if(n.length<2||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.hidden=false;return}err.hidden=true;
-var btn=f.querySelector('button');btn.disabled=true;
-if(!KIT_GUIDE_FORM){window.open('https://wa.me/971552473989?text='+encodeURIComponent('مرحبًا DoDigital، اشتريت دليل فريق التسويق بالذكاء الاصطناعي\nالاسم: '+n+'\nالبريد: '+em),'_blank','noopener');f.hidden=true;done.hidden=false;return}
+var n=f.elements.name.value.trim(),em=f.elements.email.value.trim();
+if(n.length<2||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em))return fail(MSG.bad);
+err.hidden=true;btn.disabled=true;
+// No Kit form id yet: hand over on WhatsApp, and never claim that an email was sent.
+if(!KIT_GUIDE_FORM){var u='https://wa.me/971552473989?text='+encodeURIComponent('مرحبًا DoDigital، اشتريت دليل فريق التسويق بالذكاء الاصطناعي\nالاسم: '+n+'\nالبريد: '+em);
+wa.querySelector('[data-wa-link]').href=u;window.open(u,'_blank','noopener');show(wa);return}
 var d=new FormData();d.append('email_address',em);d.append('fields[first_name]',n);
-fetch('https://app.kit.com/forms/'+KIT_GUIDE_FORM+'/subscriptions',{method:'POST',mode:'no-cors',body:d}).catch(function(){}).then(function(){
-if(typeof window.clarity==='function')window.clarity('event','guide_email_submitted');f.hidden=true;done.hidden=false});
+fetch('https://app.kit.com/forms/'+KIT_GUIDE_FORM+'/subscriptions',{method:'POST',mode:'no-cors',body:d}).then(function(){
+if(typeof window.clarity==='function')window.clarity('event','guide_email_submitted');show(done)},function(){fail(MSG.net)});
 });
 })();
 </script>

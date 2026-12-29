@@ -11,6 +11,7 @@
 - [قوالب للتسويق](https://dodigital.me/templates.html): مخططات PDF عربية للسوشيال ميديا والإعلانات والمواسم
 - [كتبنا](https://dodigital.me/books.html): كتاب ChatGPT بالعربي
 - [تواصل معنا](https://dodigital.me/contact.html): واتساب والبريد والمكاتب
+- [دليل مجاني: ابنِ فريق تسويق كاملًا بالذكاء الاصطناعي](https://dodigital.me/ai-marketing-team-guide.html): دليل PDF عربي مجاني من 20 صفحة (إعداد محمد هشام أبو القمبز، نشر DoDigital) لبناء أربعة وكلاء تسويق على كلود: السوشيال، والسيو، والإعلانات، والمبيعات
 - [دليل المتجر الإلكتروني في الخليج](https://dodigital.me/store-guide.html): كل مقالات المتاجر مرتبة حسب مراحل نمو المتجر
 - [English blog](https://dodigital.me/en/blog.html): practical marketing and e-commerce guides for the Gulf
 
